@@ -94,5 +94,5 @@ If you'd like to connect or collaborate:
 **Karthik Chaithanya Papatla**  
 Berlin, Germany  
 Email: kcpapatla@gmail.com  
-GitHub: https://github.com/karthik1209-git
-Portfolio: worksofkcp.framer.website
+Portfolio: [worksofkcp.framer.website](https://worksofkcp.framer.website)  
+GitHub: [https://github.com/karthik1209-git](https://github.com/karthik1209-git)
